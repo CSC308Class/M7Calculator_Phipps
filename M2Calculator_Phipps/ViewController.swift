@@ -20,6 +20,10 @@ class ViewController: UIViewController {
     
     @IBAction func operatorButton(_ sender: Any) {
         let actionSheet = UIAlertController(title: nil, message: nil, preferredStyle: .actionSheet)
+        
+        //let plusAction = UIAlertAction(title: "+(plus)", style: .default, handler: {(action: UIAlertAction)->() in
+         //   self.selectOperator.setTitle("+", for: .normal)
+        //})
         let plusAction =  UIAlertAction(title: "+", style: .default){_ in self.selectOperator.setTitle("+", for: .normal)}
         actionSheet.addAction(plusAction)
         present(actionSheet, animated: true)
